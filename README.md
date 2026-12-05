@@ -1,8 +1,9 @@
-![Hi](https://image.noelshack.com/fichiers/2020/35/5/1598601380-tenor.gif)
+![Hi]([https://in.pinterest.com/pin/341077371782128603/](https://i.pinimg.com/originals/62/31/09/62310963eb8538ce8d5b7e4540387bfb.gif))
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=call-042PE&layout=compact" alt="call-042PE" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=call-042PE&show_icons=true" alt="call-042PE" /></p>
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=call-042PE&layout=compact" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=call-042PE&show_icons=true" alt="GitHub Stats" />
+</p>
 
 <!--
 **call-042PE/call-042PE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
