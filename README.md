@@ -1,8 +1,8 @@
-![Hi]([https://in.pinterest.com/pin/341077371782128603/](https://i.pinimg.com/originals/62/31/09/62310963eb8538ce8d5b7e4540387bfb.gif))
+![Hi](https://media1.tenor.com/m/qLMLervyViYAAAAC/simpson-simpsons.gif)
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=call-042PE&layout=compact" alt="Top Languages" />
-  <img src="https://github-stats-extended.vercel.app/api?username=call-042PE&show_icons=true" alt="GitHub Stats" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=call-042PE&layout=compact" alt="Top Languages" />
+<img src="https://github-stats-extended.vercel.app/api?username=call-042PE&show_icons=true" alt="GitHub Stats" />
 </p>
 
 <!--
